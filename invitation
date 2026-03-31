@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invitation</title>
+</head>
+<body style="text-align:center; font-family:Arial; background-color:#fbe7c6;">
+
+    <h1 style="color:#d63384;">You're Invited! 🎉</h1>
+
+    <h2>Birthday Party</h2>
+
+    <p>
+        Join us to celebrate a special day filled with fun, laughter, and joy!
+    </p>
+
+    <h3>📅 Date: 10th April 2026</h3>
+    <h3>⏰ Time: 5:00 PM</h3>
+    <h3>📍 Venue: My Home, Bangalore</h3>
+
+    <p>
+        We would love to have your presence on this special occasion.
+    </p>
+
+    <h2 style="color:green;">See You There! 💖</h2>
+
+</body>
+</html>
